@@ -21,7 +21,7 @@ Pre-trained model (model.h5) for instant predictions
 
 Clone this repository:
 
-git clone https://github.com/Gaurav-2627/Animal_Breed_Classifier.git
+git clone https://github.com/monika592/AnimalBreedClassifier.git
 cd Animal_Breed_Classifier
 
 
